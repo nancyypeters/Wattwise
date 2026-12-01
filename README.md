@@ -2,8 +2,8 @@
 
 **An AI-powered, carbon- and cost-aware UK home energy optimisation platform.**
 
-WattWise forecasts two live signals for your region — the **electricity price** (p/kWh,
-e.g. Octopus Agile) and the **grid carbon intensity** (gCO2/kWh, from NESO) — and
+WattWise forecasts two live signals for your region, the **electricity price** (p/kWh,
+e.g. Octopus Agile) and the **grid carbon intensity** (gCO2/kWh, from NESO), and
 recommends *when* to run flexible appliances (EV charging, heat pump, dishwasher,
 washing machine) so they finish by your deadline while being as cheap and clean as
 possible. It then reports the £ and kgCO2 saved versus the evening peak, and an AI
