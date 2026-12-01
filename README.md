@@ -2,8 +2,8 @@
 
 **A carbon- and cost-aware UK home-energy optimisation platform.**
 
-WattWise pulls two live UK signals for your region — the **electricity price** (p/kWh, Octopus
-Agile) and the **grid carbon intensity** (gCO₂/kWh, NESO) — forecasts them, and works out *when*
+WattWise pulls two live UK signals for your region, the **electricity price** (p/kWh, Octopus
+Agile) and the **grid carbon intensity** (gCO₂/kWh, NESO), forecasts them, and works out *when*
 to run flexible appliances (EV charging, heat pump, dishwasher, washing machine) so they finish by
 your deadline while being as cheap and as clean as possible. It then shows the **£ and kg CO₂ saved**
 versus running at the 4–7 pm peak.
@@ -18,12 +18,12 @@ Final-year BSc (Hons) Computer Science project — Nancy Peter, UA92 Manchester.
 
 Built and running end to end:
 
-- ✅ **Data pipeline** — pulls real half-hourly price (Octopus) and carbon (NESO) data, cleans and combines it.
-- ✅ **Exploratory analysis** — notebook comparing cost vs carbon across the day and by region.
-- ✅ **Forecasting** — ML models (Linear / Random Forest / Gradient Boosting) benchmarked against a naive baseline, using a chronological train/test split.
-- ✅ **Optimisation engine** — a constraint-based scheduler that places each appliance in its best slots while meeting deadlines, with a cheapest ↔ greenest control. Covered by unit tests.
-- ✅ **Savings** — £ and kg CO₂ saved versus the evening peak.
-- ✅ **App** — an interactive Streamlit interface that ties it together.
+- ✅ **Data pipeline**: pulls real half-hourly price (Octopus) and carbon (NESO) data, cleans and combines it.
+- ✅ **Exploratory analysis**: notebook comparing cost vs carbon across the day and by region.
+- ✅ **Forecasting**: ML models (Linear / Random Forest / Gradient Boosting) benchmarked against a naive baseline, using a chronological train/test split.
+- ✅ **Optimisation engine**: a constraint-based scheduler that places each appliance in its best slots while meeting deadlines, with a cheapest ↔ greenest control. Covered by unit tests.
+- ✅ **Savings**: £ and kg CO₂ saved versus the evening peak.
+- ✅ **App**: an interactive Streamlit interface that ties it together.
 
 Planned extensions: an LLM assistant that explains the plan in plain English, a grid-scale
 multi-agent simulation (what happens if thousands of homes shift to the same cheap hours), and a
